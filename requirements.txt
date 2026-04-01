@@ -1,0 +1,20 @@
+# Core frameworks
+langgraph>=0.2.0
+crewai>=0.80.0
+crewai-tools>=0.17.0
+
+# Google Gemini LLM
+google-generativeai>=0.8.0
+langchain-google-genai>=2.0.0
+
+# LangChain core
+langchain>=0.3.0
+langchain-community>=0.3.0
+
+# Search tools (free, no API key needed)
+duckduckgo-search>=6.0.0
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+typing-extensions>=4.0.0
